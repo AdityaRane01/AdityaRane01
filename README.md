@@ -60,12 +60,6 @@ My goal is to keep exploring, stay curious, and steadily build the engineering s
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=AdityaRane01&show_icons=true&theme=tokyonight" alt="Aditya Rane's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaRane01&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
-</p>
 
 ---
 
